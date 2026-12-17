@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warzone Armería - Comentarios</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://e7.pngegg.com/pngimages/710/115/png-clipart-computer-icons-favicon-science-iconfinder-free-science-icon-text-logo.png">
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+    <header class="bg-gray-800 sticky top-0 z-50 px-4 py-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Warzone Armería</h1>
+            <nav>
+                <div class="hidden md:flex space-x-4">
+                    <a href="index.html" class="hover:text-gray-300">Inicio</a>
+                    <a href="index.html#weapons" class="hover:text-gray-300">Top 10</a>
+                    <a href="builds.html" class="hover:text-gray-300">Builds</a>
+                    <a href="comments.html" class="hover:text-gray-300">Comentarios</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <section class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">Comentarios</h2>
+            <p class="text-gray-400">¡Comparte tu opinión sobre la página!</p>
+        </section>
+
+        <!-- Formulario de comentarios -->
+        <div class="max-w-2xl mx-auto bg-gray-800 rounded-lg p-6 shadow-lg">
+            <form id="commentForm" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Nombre</label>
+                    <input type="text" id="name" name="name" required
+                        class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:ring-blue-500 focus:border-blue-500 text-white">
+                </div>
+
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                    <input type="email" id="email" name="email" required
+                        class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:ring-blue-500 focus:border-blue-500 text-white">
+                </div>
+
+                <div>
+                    <label for="rating" class="block text-sm font-medium text-gray-300 mb-2">Valoración</label>
+                    <div class="flex space-x-4">
+                        <div class="flex items-center">
+                            <input type="radio" id="rating1" name="rating" value="1" required class="mr-2">
+                            <label for="rating1">1</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="radio" id="rating2" name="rating" value="2" class="mr-2">
+                            <label for="rating2">2</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="radio" id="rating3" name="rating" value="3" class="mr-2">
+                            <label for="rating3">3</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="radio" id="rating4" name="rating" value="4" class="mr-2">
+                            <label for="rating4">4</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="radio" id="rating5" name="rating" value="5" class="mr-2">
+                            <label for="rating5">5</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="comment" class="block text-sm font-medium text-gray-300 mb-2">Comentario</label>
+                    <textarea id="comment" name="comment" rows="4" required
+                        class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:ring-blue-500 focus:border-blue-500 text-white"></textarea>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Enviar Comentario
+                </button>
+            </form>
+        </div>
+
+        <!-- Sección de comentarios existentes -->
+        <div class="mt-12">
+            <h3 class="text-2xl font-bold mb-6">Comentarios Recientes</h3>
+            <div id="comments" class="space-y-6">
+                <!-- Comentarios predeterminados -->
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-lg font-bold text-blue-400">Carlos Rodriguez</h4>
+                            <div class="text-yellow-400 my-2">★★★★★</div>
+                        </div>
+                        <span class="text-gray-400 text-sm">07/12/2024</span>
+                    </div>
+                    <p class="text-gray-300 mt-2">¡Excelente página! Me ha ayudado mucho a mejorar mis builds en Warzone. La información está muy bien organizada y las recomendaciones son muy útiles.</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-lg font-bold text-blue-400">Ana García</h4>
+                            <div class="text-yellow-400 my-2">★★★★☆</div>
+                        </div>
+                        <span class="text-gray-400 text-sm">06/12/2024</span>
+                    </div>
+                    <p class="text-gray-300 mt-2">Me encanta el diseño de la página y cómo se pueden ver las estadísticas de cada arma. Sería genial si pudieran agregar más builds personalizados.</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-lg font-bold text-blue-400">Miguel Ángel</h4>
+                            <div class="text-yellow-400 my-2">★★★★★</div>
+                        </div>
+                        <span class="text-gray-400 text-sm">05/12/2024</span>
+                    </div>
+                    <p class="text-gray-300 mt-2">La función de voltear las tarjetas para ver las estadísticas es genial. ¡Gracias por el detalle del recuerdo a David en la sección de Sykov Duales!</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h4 class="text-lg font-bold text-blue-400">Laura Martínez</h4>
+                            <div class="text-yellow-400 my-2">★★★★★</div>
+                        </div>
+                        <span class="text-gray-400 text-sm">04/12/2024</span>
+                    </div>
+                    <p class="text-gray-300 mt-2">Las builds recomendadas funcionan muy bien. He mejorado mucho mi juego siguiendo estos consejos. El carrusel de imágenes también está muy chulo.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 py-4 mt-8">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <p>&copy; 2024 Warzone Armería. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('commentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const comment = document.getElementById('comment').value;
+            const ratingInput = document.querySelector('input[name="rating"]:checked');
+            if (!ratingInput) return;
+            const rating = parseInt(ratingInput.value, 10);
+
+            const commentElement = document.createElement('div');
+            commentElement.className = 'bg-gray-800 rounded-lg p-6';
+            commentElement.innerHTML = `
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="text-lg font-bold text-blue-400">${name}</h4>
+                        <div class="text-yellow-400 my-2">
+                            ${'★'.repeat(rating)}${'☆'.repeat(5 - rating)}
+                        </div>
+                    </div>
+                    <span class="text-gray-400 text-sm">${new Date().toLocaleDateString()}</span>
+                </div>
+                <p class="text-gray-300 mt-2">${comment}</p>
+            `;
+
+            const commentsContainer = document.getElementById('comments');
+            commentsContainer.appendChild(commentElement);
+
+            e.target.reset();
+            alert('¡Comentario enviado con éxito!');
+        });
+    </script>
+</body>
+</html>
